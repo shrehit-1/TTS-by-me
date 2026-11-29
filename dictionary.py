@@ -84,7 +84,42 @@ WORD_MAP = {
     "ooye": "ओए", "namaste": "नमस्ते",
 
     # added by me
-    "bsdk": "भोसडीके", "wdym": "व्हाट डू यू मीन", "bkl": "बहन के लोड़े", "h": "है", "kkrh": "क्या कर रहे हो","vhi":"वही", "aacha":"अच्छा","issue":"इश्यू"
+    "bsdk": "भोसडीके", "wdym": "व्हाट डू यू मीन", "bkl": "बहन के लोड़े", 
+    "h": "है", "kkrh": "क्या कर रहे हो","vhi":"वही", "aacha":"अच्छा","issue":"इश्यू", 
+    "aare":"अरे", "arey":"अरे", "bhai":"भाई", "yaar":"यार", "tum":"तुम", "tu":"तू", "aap":"आप", 
+    "hum":"हम", "hamari":"हमारी", "hamare":"हमारे", "meri":"मेरी", "mera":"मेरा", "mere":"मेरे", 
+    "apni":"अपनी", "apna":"अपना", "apne":"अपने", "mujhe":"मुझे", "mujhse":"मुझसे", "tujhe":"तुझे", 
+    "tumhe":"तुम्हें", "kya":"क्या", "kyu":"क्यों", "kyon":"क्यों", "kaise":"कैसे", "kaisa":"कैसा", 
+    "kaisi":"कैसी", "kab":"कब", "kahan":"कहाँ", "kidhar":"किधर", "kitna":"कितना", 
+    "kitni":"कितनी", "kitne":"कितने", "kaun":"कौन", "kis":"किस", "kisko":"किसको", 
+    "kiske":"किसके", "ka":"का", "ki":"की", "ke":"के", "ko":"को", "se":"से", "mein":"में", 
+    "me":"में", "par":"पर", "pe":"पे", "tak":"तक", "tk":"तक", "bhi":"भी", "bhe":"भी", "hi":"ही", 
+    "aur":"और", "ya":"या", "to":"तो", "toh":"तो", "lekin":"लेकिन", "magar":"मगर", "kyunki":"क्योंकि", 
+    "agar":"अगर", "jab":"जब", "tab":"तब", "ab":"अब", "abhi":"अभी", "aaj":"आज", "kal":"कल", 
+    "phir":"फिर", "fir":"फिर", "baad":"बाद", "pehle":"पहले", "baaki":"बाकी", "bas":"बस", "bs":"बस", 
+    "sirf":"सिर्फ", "sab":"सब", "saare":"सारे", "saari":"सारी", "sabhi":"सभी", "kuch":"कुछ", "koi":"कोई", 
+    "kaafi":"काफ़ी", "bahut":"बहुत", "bohot":"बहुत", "zyada":"ज़्यादा", "thoda":"थोड़ा", "thodi":"थोड़ी", "thode":"थोड़े", 
+    "kam":"कम", "jyada":"ज़्यादा", "bilkul":"बिल्कुल", "sahi":"सही", "galat":"गलत", "acha":"अच्छा", "achha":"अच्छा", 
+    "accha":"अच्छा", "achhi":"अच्छी", "acchi":"अच्छी", "theek":"ठीक", "thik":"ठीक", "hai":"है", "hain":"हैं", 
+    "ho":"हो", "hu":"हूँ", "hun":"हूँ", "tha":"था", "thi":"थी", "the":"थे", "hoga":"होगा", "hogi":"होगी",
+    "honge":"होंगे", "raha":"रहा", "rahi":"रही", "rahe":"रहे", "kar":"कर", "karo":"करो", "kare":"करे", 
+    "karna":"करना", "krna":"करना", "karke":"करके", "kiya":"किया", "kiye":"किए", "bata":"बता", 
+    "batao":"बताओ", "batana":"बताना", "btata":"बताता", "batata":"बताता", "batati":"बताती", "samjha":"समझा", 
+    "samjhao":"समझाओ", "samajh":"समझ", "samajhne":"समझने", "de":"दे", "dena":"देना", "do":"दो", "le":"ले", 
+    "lena":"लेना", "nikal":"निकाल", "nikalo":"निकालो", "nikalke":"निकालकर", "rakh":"रख", "rakhna":"रखना", "rakho":"रखो", 
+    "mil":"मिल", "milega":"मिलेगा", "mili":"मिली", "gaya":"गया", "gayi":"गई", "gaye":"गए", "aaya":"आया", 
+    "aayi":"आई", "aage":"आगे", "peeche":"पीछे", "upar":"ऊपर", "neeche":"नीचे", "andar":"अंदर", 
+    "bahar":"बाहर", "ghar":"घर", "college":"कॉलेज", "padhai":"पढ़ाई", "padhna":"पढ़ना", "likhna":"लिखना", 
+    "sikhna":"सीखना", "sikhein":"सीखें", "kaam":"काम", "baat":"बात", "baatein":"बातें", "jaankari":"जानकारी", 
+    "sawal":"सवाल", "jawab":"जवाब", "madad":"मदद", "zaroor":"ज़रूर", "shayad":"शायद", "sach":"सच", 
+    "maza":"मज़ा", "mast":"मस्त", "badhiya":"बढ़िया", "badiya":"बढ़िया", "dikkat":"दिक्कत", "pareshani":"परेशानी", 
+    "samay":"समय", "waqt":"वक़्त", "din":"दिन", "raat":"रात", "subah":"सुबह", "shaam":"शाम", "aajkal":"आजकल", 
+    "jitna":"जितना", "jitni":"जितनी", "jitne":"जितने", "jaisa":"जैसा", "jaise":"जैसे", "waise":"वैसे", "aisa":"ऐसा", 
+    "aisi":"ऐसी", "aise":"ऐसे", "bina":"बिना", "saath":"साथ", "liye":"लिए", "tarika":"तरीका", "asaan":"आसान", 
+    "mushkil":"मुश्किल", "shuru":"शुरू", "lagbhag":"लगभग", "aaspaas":"आसपास", "permission":"परमिशन", "sahmati":"सहमति", 
+    "saboot":"सबूत", "ghatna":"घटना", "gambhir":"गंभीर", "vyaktigat":"व्यक्तिगत", "vittiya":"वित्तीय", "suraksha":"सुरक्षा", 
+    "pushti":"पुष्टि", "sandigdh":"संदिग्ध", "sanlagna":"संलग्न", "raaz":"राज़", "safar":"सफ़र", "hasil":"हासिल", 
+    "istemal":"इस्तेमाल", "laga":"लगा", "clear":"क्लियर"
 }
 
 # Words that only help detection (no fixed Devanagari meaning needed).
